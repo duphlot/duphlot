@@ -1,6 +1,6 @@
 <div align="center">
 
-# Phan Thuy Dung
+# Phan Thuỳ Dung
 
 **Computer Science @HCMUT · AI Agents & NLP Researcher**
 
